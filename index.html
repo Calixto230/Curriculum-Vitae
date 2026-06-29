@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Calixto Zavala Gutierrez | CV</title>
+    <meta name="description" content="CV web de Calixto Zavala Gutierrez: sistemas, soporte tecnico, infraestructura, ciberseguridad y desarrollo.">
+    <meta name="theme-color" content="#07172e">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Calixto Zavala Gutierrez",
+        "email": "mailto:calizg897@gmail.com",
+        "telephone": "8110320925",
+        "jobTitle": "Sistemas, soporte tecnico y ciberseguridad",
+        "knowsAbout": ["Soporte tecnico", "Ciberseguridad", "Microsoft 365", "Node.js", "SQL Server", "Fortinet", "MDM"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#experiencia">Saltar a experiencia</a>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand-mark">CZ</span>
+        <span class="brand-copy">
+          <strong>Calixto Zavala</strong>
+          <small>IT support & security</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Secciones del CV">
+        <a href="#aportes">Aportes</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="#skills">Skills</a>
+        <a href="#educacion">Educacion</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="availability" href="#contacto">
+        <span aria-hidden="true"></span>
+        Disponible
+      </a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <canvas class="tech-canvas" id="techCanvas" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow light" id="updatedLabel"></p>
+            <h1 id="personName"></h1>
+            <p class="headline" id="headline"></p>
+            <p class="role-line">
+              <span>Especialidad activa</span>
+              <strong id="roleRotator">Soporte TI</strong>
+            </p>
+            <p class="summary" id="summary"></p>
+            <div class="hero-tags" id="heroTags" aria-label="Explorar experiencia por area"></div>
+
+            <div class="action-row" aria-label="Acciones principales">
+              <a class="button primary" href="./assets/cv-calixto-zavala.pdf" download>Descargar CV</a>
+              <a class="button light-button" id="emailButton" href="#">Contactar</a>
+              <button class="button ghost-light" type="button" id="copySummary">Copiar perfil</button>
+            </div>
+          </div>
+
+          <aside class="profile-panel" aria-label="Explorador de perfil">
+            <div class="panel-status">
+              <span>PROFILE_SYS</span>
+              <span class="online-status">ONLINE</span>
+            </div>
+
+            <div class="identity-block">
+              <div class="portrait" aria-hidden="true">
+                <span>CZ</span>
+              </div>
+              <div>
+                <p class="panel-label">Perfil profesional</p>
+                <p class="panel-title">Sistemas + Seguridad</p>
+              </div>
+            </div>
+
+            <div class="capability-switcher" id="capabilitySwitcher" aria-label="Areas del perfil"></div>
+
+            <div class="capability-output" aria-live="polite">
+              <span id="capabilityCode">01 / SUPPORT</span>
+              <strong id="capabilityTitle">Soporte que acompana</strong>
+              <p id="capabilityText"></p>
+            </div>
+
+            <div class="quick-contact" id="quickContact"></div>
+          </aside>
+        </div>
+
+        <a class="hero-scroll-cue" href="#aportes">
+          <span aria-hidden="true"></span>
+          Explorar perfil
+        </a>
+      </section>
+
+      <section class="metrics-band" id="aportes" aria-label="Indicadores">
+        <div class="band-heading">
+          <div>
+            <p class="eyebrow">En pocas palabras</p>
+            <h2>Lo que puedo aportar</h2>
+          </div>
+          <p>Un perfil que conecta operacion, seguridad y mejora continua.</p>
+        </div>
+        <div class="metrics" id="metrics"></div>
+      </section>
+
+      <section class="section-shell" id="experiencia">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Trayectoria laboral</p>
+            <h2>Experiencia explicada para reclutadores</h2>
+          </div>
+          <button class="button compact" type="button" id="printButton">Imprimir</button>
+        </div>
+
+        <div class="filter-row" id="focusFilters" role="group" aria-label="Filtrar experiencia"></div>
+        <div class="timeline" id="experienceList"></div>
+      </section>
+
+      <section class="section-shell alt" id="skills">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Herramientas y forma de trabajar</p>
+            <h2>Skills</h2>
+          </div>
+        </div>
+        <div class="skills-explorer">
+          <div class="skills-tabs" id="skillsTabs" role="tablist" aria-label="Categorias de skills"></div>
+          <div class="skill-panel" id="skillPanel" role="tabpanel"></div>
+        </div>
+      </section>
+
+      <section class="section-shell two-column" id="educacion">
+        <div>
+          <p class="eyebrow">Formacion</p>
+          <h2>Educacion</h2>
+          <div class="simple-list" id="educationList"></div>
+        </div>
+
+        <div>
+          <p class="eyebrow">Actualizacion</p>
+          <h2>Cursos y certificaciones</h2>
+          <div class="tag-cloud" id="certificationList"></div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacto">
+        <div>
+          <p class="eyebrow">Contacto directo</p>
+          <h2>Hablemos de la vacante</h2>
+          <p id="contactText"></p>
+        </div>
+        <div class="contact-actions">
+          <button class="button primary" type="button" id="copyEmail">Copiar correo</button>
+          <button class="button" type="button" id="copyPhone">Copiar telefono</button>
+          <button class="button ghost" type="button" id="openPdf">Ver PDF</button>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="pdf-dialog" id="pdfDialog" aria-label="CV original en PDF">
+      <div class="dialog-header">
+        <strong>CV original</strong>
+        <button class="button compact" type="button" id="closePdf">Cerrar</button>
+      </div>
+      <div class="pdf-frame" id="pdfFrame">
+        <a href="./assets/cv-calixto-zavala.pdf">Abrir PDF</a>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer class="site-footer">
+      <span>Calixto Zavala Gutierrez</span>
+      <a href="#inicio">Volver arriba</a>
+    </footer>
+
+    <script src="./data/cv.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
